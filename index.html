@@ -1,0 +1,98 @@
+	<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tu Empresa HVAC — Inicio</title>
+
+  <!-- Fuentes (necesitas internet la primera vez) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Roboto+Slab:wght@600&display=swap" rel="stylesheet">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" role="navigation" aria-label="Menú principal">
+      <a class="logo" href="#">Tu HVAC</a>
+      <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <a class="cta" href="#contacto">Cotizar</a>
+    </nav>
+
+    <div class="hero container" id="inicio">
+      <h1>Mantenimiento y reparación HVAC confiable</h1>
+      <p>Instalación, reparación y mantenimiento para hogares y negocios. Rápido, profesional y con garantía.</p>
+      <a class="btn" href="#contacto">Solicitar presupuesto</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="servicios" class="container servicios">
+      <h2>Nuestros servicios</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Instalación</h3>
+          <p>Instalación profesional de unidades nuevas con garantía y optimización de consumo.</p>
+        </article>
+
+        <article class="card">
+          <h3>Reparación</h3>
+          <p>Diagnóstico en el día y reparación de fallos eléctricos y mecánicos.</p>
+        </article>
+
+        <article class="card">
+          <h3>Mantenimiento</h3>
+          <p>Planes preventivos para alargar la vida útil y mejorar eficiencia.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto" class="container contacto">
+      <h2>Contacto</h2>
+      <p>¿Listo para agendar? Llámanos o escríbenos.</p>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p><strong>Teléfono:</strong> <a href="tel:+1234567890">+1 (234) 567-890</a></p>
+          <p><strong>Email:</strong> <a href="mailto:info@hvac-ejemplo.com">info@hvac-ejemplo.com</a></p>
+          <p><strong>Horario:</strong> Lun - Vie 8:00 - 18:00</p>
+        </div>
+
+        <!-- Nota: este formulario usa mailto (abre tu cliente de email). Para enviar desde la web necesitarás un servicio de formulario. -->
+        <form class="contact-form" action="mailto:info@hvac-ejemplo.com" method="post" enctype="text/plain">
+          <label>Nombre
+            <input type="text" name="Nombre" required>
+          </label>
+
+          <label>Teléfono
+            <input type="tel" name="Teléfono">
+          </label>
+
+          <label>Mensaje
+            <textarea name="Mensaje" rows="4" required></textarea>
+          </label>
+
+          <button type="submit" class="btn">Enviar</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Tu HVAC — Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script>
+    // coloca el año actual automáticamente
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

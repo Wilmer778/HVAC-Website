@@ -1,0 +1,50 @@
+/* style.css - Colores y tipografías agradables */
+:root{
+  --bg: #f6fbff;
+  --primary: #0b6cf0;
+  --accent: #ff8a00;
+  --text: #0f1724;
+  --muted: #6b7280;
+  --card: #ffffff;
+  --radius: 12px;
+  --shadow: 0 8px 24px rgba(11,108,240,0.07);
+}
+
+*{box-sizing:border-box;}
+html,body{height:100%; margin:0; font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;}
+body{background:var(--bg); color:var(--text); line-height:1.5; -webkit-font-smoothing:antialiased;}
+
+.container{max-width:1100px; margin:0 auto; padding:0 18px;}
+
+.site-header{padding:20px 0 10px;}
+.nav{display:flex; align-items:center; justify-content:space-between; gap:12px;}
+.logo{font-family:"Roboto Slab", serif; font-weight:600; color:var(--primary); text-decoration:none; font-size:1.15rem;}
+.nav-links{list-style:none; display:flex; gap:18px; margin:0; padding:0; align-items:center;}
+.nav-links a{color:var(--text); text-decoration:none; font-weight:600;}
+.cta{background:var(--primary); color:white; padding:10px 14px; border-radius:10px; text-decoration:none; font-weight:600;}
+
+.hero{padding:34px 0 50px;}
+.hero h1{font-size:clamp(1.4rem, 3.6vw, 2.4rem); margin:0 0 10px;}
+.hero p{color:var(--muted); margin:0 0 16px;}
+.btn{display:inline-block; background:var(--accent); color:white; padding:10px 16px; border-radius:10px; text-decoration:none; font-weight:700;}
+
+.servicios{padding:34px 0;}
+.grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px;}
+.card{background:var(--card); padding:18px; border-radius:var(--radius); box-shadow:var(--shadow); border:1px solid rgba(15,23,36,0.04);}
+
+.contacto{padding:34px 0;}
+.contact-grid{display:grid; grid-template-columns: 1fr 360px; gap:20px; align-items:start;}
+.contact-info p{margin:6px 0; color:var(--muted);}
+.contact-form label{display:block; margin-bottom:12px; font-size:0.95rem;}
+.contact-form input, .contact-form textarea{width:100%; padding:10px; border-radius:8px; border:1px solid #d6dbe8; font-family:inherit; margin-top:6px;}
+.contact-form .btn{display:inline-block; margin-top:6px; border:none; cursor:pointer;}
+
+.site-footer{padding:18px 0; text-align:center; background:transparent; color:var(--muted); border-top:1px solid rgba(11,108,240,0.04);}
+
+/* Responsive */
+@media (max-width:800px){
+  .nav-links{display:none;}
+  .contact-grid{grid-template-columns:1fr;}
+  .cta{padding:8px 10px;}
+  .hero{text-align:center;}
+}
